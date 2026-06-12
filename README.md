@@ -18,16 +18,16 @@
 
 <h3 align="left">Connect with me</h3>
 <p align="left">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME" target="https://github.com/YashJPrajapati">
+  <a href="https://github.com/YashJPrajapati/" target="_blank">
     <img align="center" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" height="32" />
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG" target="_blank">
+  <a href="https://www.linkedin.com/in/yash-prajapati-yp27/" target="_blank">
     <img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" height="32" />
   </a>
-  <a href="mailto:your-email@example.com" target="_blank">
+  <a href="mailto:your-yashprajapati2017@gmail.com" target="_blank">
     <img align="center" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" height="32" />
   </a>
-  <a href="https://www.geeksforgeeks.org/user/YOUR_GFG_USERNAME/" target="_blank">
+  <a href="https://www.geeksforgeeks.org/user/yashprajavplq/" target="_blank">
     <img align="center" src="https://img.shields.io/badge/GeeksforGeeks-0F9D58?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="gfg" height="32" />
   </a>
   <!-- Add LeetCode / CodeChef / Kaggle only if you actually use them -->
@@ -68,8 +68,6 @@
 - 🛰️ **Border Intrusion & Drone Threat Detection**  
   Multi-class detection of humans, drones, and suspicious objects using surveillance datasets.
 
-- 🧪 **Smart Perfume Recommendation System**  
-  AI-based recommendation engine using user preferences and fragrance notes.
 
 (Will link these to public repos once they’re pushed.)
 
@@ -77,5 +75,5 @@
 
 <h3 align="left">GitHub Stats</h3>
 
-![Yash's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+![Yash's GitHub stats](https://github-readme-stats.vercel.app/api?username=YashJPrajapati&show_icons=true&theme=radical)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YashJPrajapati&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
