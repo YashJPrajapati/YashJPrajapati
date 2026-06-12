@@ -101,15 +101,15 @@ Development of practical backend-driven applications using Django, APIs, databas
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=YashJPrajapati&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Yash GitHub stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashJPrajapati&layout=compact&langs_count=8&theme=radical" alt="Top languages" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=YashJPrajapati&show_icons=true&theme=default&include_all_commits=true&count_private=true" alt="Yash GitHub stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashJPrajapati&layout=compact&langs_count=8&theme=default" alt="Top languages" />
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:8A2BE2&height=100&section=footer" width="100%" />
+  <i>Focused on building practical AI systems through research, experimentation, and real-world projects.</i>
 </p>
