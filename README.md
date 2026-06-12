@@ -9,9 +9,8 @@
 - 🔭 Currently working on **UAV-based IED detection, border intrusion & drone threat detection (YOLO, RGB–Thermal fusion)**  
 - 🧠 Also building **AI-powered web applications** (Django, REST APIs, analytics dashboards)  
 - 🌱 Deepening my knowledge in **advanced computer vision, explainable AI, and model deployment**  
-- 👯 Open to collaborate on **research projects, security-focused CV systems, and open-source ML tools**  
 - 💬 Ask me about **Python, YOLOv8, OpenCV, PyTorch, Django, REST APIs, PostgreSQL, data analytics**  
-- 📫 Reach me at **your-email@example.com**  
+- 📫 Reach me at **yashprajapati2017@gmail.com**  
 - 🎯 Goal: Build impactful AI systems for security, surveillance, and real-world applications  
 
 ---
