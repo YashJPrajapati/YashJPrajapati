@@ -1,46 +1,44 @@
-<h1 align="center">Hi there 👋, I'm Yash Prajapati</h1>
+<h1 align="center">Yash Prajapati</h1>
 <h3 align="center">AI/ML Engineer • Computer Vision Researcher • Python Developer</h3>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=M.Tech+DSML+Student+at+Rashtriya+Raksha+University;Building+AI+for+Surveillance+and+Security;Working+with+YOLO%2C+OpenCV%2C+PyTorch%2C+Django;Always+Learning%2C+Building%2C+and+Improving" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://github.com/MadhuSaini22/ag-grid-tables/assets/81684710/b74b9e45-202b-4bfd-80d4-23c9706a7903" alt="Coding" width="380" />
-</p>
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 M.Tech in **Data Science & Machine Learning** at **Rashtriya Raksha University, Gujarat**
-- 🔭 Currently working on **UAV-based IED detection**, **border intrusion detection**, and **drone threat analysis**
-- 🧠 Interested in **computer vision**, **deep learning**, **RGB-thermal fusion**, and **explainable AI**
-- 🛠 Also building **AI-powered web applications** using **Django, REST APIs, and analytics workflows**
-- 🌱 Currently improving my skills in **advanced object detection**, **model deployment**, and **research-oriented development**
-- 💬 Ask me about **Python, YOLOv8, OpenCV, PyTorch, Django, PostgreSQL, and data analytics**
-- 📫 Reach me at **yashprajapati2017@gmail.com**
-- 🎯 Career goal: **Build impactful AI systems for security, surveillance, and real-world deployment**
-
----
-
-## 🤝 Connect with Me
-
-<p align="center">
-  <a href="https://github.com/YashJPrajapati" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="mailto:yashprajapati2017@gmail.com">
+    <img src="https://img.shields.io/badge/Email-yashprajapati2017%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/yash-prajapati-yp27/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Yash%20Prajapati-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:yashprajapati2017@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://github.com/YashJPrajapati" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-YashJPrajapati-181717?style=flat-square&logo=github&logoColor=white" />
   </a>
   <a href="https://www.geeksforgeeks.org/user/yashprajavplq/" target="_blank">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-0F9D58?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
+    <img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=1F6FEB&center=true&vCenter=true&width=800&lines=M.Tech+DSML+Student+at+Rashtriya+Raksha+University;Building+AI+systems+for+surveillance+and+security;Working+with+YOLO%2C+OpenCV%2C+PyTorch%2C+and+Django;Research-driven+developer+focused+on+real-world+impact" alt="Typing SVG" />
+</p>
+
+---
+
+## About
+
+I am an M.Tech student in Data Science and Machine Learning at Rashtriya Raksha University, Gujarat, with a strong focus on computer vision, deep learning, and research-oriented AI development.
+
+My work is centered around surveillance and security applications, including UAV-based IED detection, border intrusion monitoring, drone threat analysis, and practical backend-powered AI systems.
+
+---
+
+## Focus Areas
+
+<p>
+  <img src="https://img.shields.io/badge/Computer%20Vision-1F6FEB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Object%20Detection-0E8A16?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/YOLOv8-111111?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RGB--Thermal%20Fusion-7A3E9D?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Explainable%20AI-BD561D?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Django%20APIs-0C4B33?style=for-the-badge" />
 </p>
 
 ---
@@ -86,27 +84,40 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🚁 UAV-based IED Detection using YOLO & RGB-Thermal Fusion
-Real-time detection of IED-like threats from aerial imagery using deep learning and surveillance-oriented computer vision.
+### UAV-based IED Detection using YOLO and RGB-Thermal Fusion
+Research-driven detection of IED-like threats from aerial imagery using deep learning and multimodal sensing.
 
-### 🛰️ Border Intrusion & Drone Threat Detection
-Detection of humans, drones, and suspicious activity in border surveillance environments using object detection models.
+### Border Intrusion and Drone Threat Detection
+Detection of humans, drones, and suspicious movement in surveillance environments using object detection pipelines.
 
-### 🌐 AI-powered Web Applications
-Development of practical backend-driven applications using Django, APIs, databases, and analytics dashboards.
+### AI-powered Web Applications
+Practical backend systems built with Django, REST APIs, databases, and analytics-oriented workflows.
 
-> Repo links will be added here as the projects are pushed and documented.
+> Project repository links will be added here as the repositories are finalized and documented.
 
 ---
 
-## GitHub Stats
+## GitHub Overview
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=YashJPrajapati&show_icons=true&theme=default&include_all_commits=true&count_private=true" alt="Yash GitHub stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashJPrajapati&layout=compact&langs_count=8&theme=default" alt="Top languages" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=YashJPrajapati&show_icons=true&theme=default&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashJPrajapati&layout=compact&langs_count=8&theme=default" alt="Top languages" />
 </p>
+
+---
+
+<details>
+  <summary><b>More about what I'm working on</b></summary>
+  <br>
+
+- Building placement-ready GitHub repositories with better documentation
+- Strengthening project presentation for internships and placements
+- Expanding practical work in surveillance AI and computer vision systems
+- Growing as a researcher-engineer through implementation-focused projects
+
+</details>
 
 ---
 
