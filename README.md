@@ -18,7 +18,7 @@
 
 <h3 align="left">Connect with me</h3>
 <p align="left">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME" target="https://github.com/YashJPrajapati">
     <img align="center" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" height="32" />
   </a>
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG" target="_blank">
