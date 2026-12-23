@@ -1,126 +1,50 @@
-<h1 align="center">Yash Prajapati</h1>
-<h3 align="center">AI/ML Engineer • Computer Vision Researcher • Python Developer</h3>
+# Yash Prajapati
 
-<p align="center">
-  <a href="mailto:yashprajapati2017@gmail.com">
-    <img src="https://img.shields.io/badge/Email-yashprajapati2017%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/yash-prajapati-yp27/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Yash%20Prajapati-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/YashJPrajapati" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-YashJPrajapati-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.geeksforgeeks.org/user/yashprajavplq/" target="_blank">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" />
-  </a>
-</p>
+**AI/ML engineer and founder of [Strive System Labs Pvt. Ltd.](https://info.strivesl.in)** · Surat, India
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=1F6FEB&center=true&vCenter=true&width=800&lines=M.Tech+DSML+Student+at+Rashtriya+Raksha+University;Building+AI+systems+for+surveillance+and+security;Working+with+YOLO%2C+OpenCV%2C+PyTorch%2C+and+Django;Research-driven+developer+focused+on+real-world+impact" alt="Typing SVG" />
-</p>
+I build computer-vision and document-AI systems, and the web and mobile platforms that put them to use. I am also an M.Tech student in Data Science and Machine Learning at Rashtriya Raksha University.
 
----
+Two habits run through the work: permissions are enforced in the database as well as the interface, and models run on the user's own device where that is practical.
 
-## About
+[LinkedIn](https://www.linkedin.com/in/yash-prajapati-yp27/) · [Strive System Labs](https://info.strivesl.in) · [Email](mailto:yashprajapati2017@gmail.com) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/yashprajavplq)
 
-I am an M.Tech student in Data Science and Machine Learning at Rashtriya Raksha University, Gujarat, with a strong focus on computer vision, deep learning, and research-oriented AI development.
+## Flagship product
 
-My work is centered around surveillance and security applications, including UAV-based IED detection, border intrusion monitoring, drone threat analysis, and practical backend-powered AI systems.
+### [Axis Strive](https://axis.strivesl.in)
 
----
+A campus placement platform that brings students, placement officers, recruiters and universities into one system, from eligibility rules and applications to interview rounds and offers. I lead its development at Strive System Labs.
 
-## Focus Areas
+`TypeScript` `React` `PostgreSQL` `Supabase` `Capacitor`
 
-<p>
-  <img src="https://img.shields.io/badge/Computer%20Vision-1F6FEB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Object%20Detection-0E8A16?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/YOLOv8-111111?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RGB--Thermal%20Fusion-7A3E9D?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Explainable%20AI-BD561D?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Django%20APIs-0C4B33?style=for-the-badge" />
-</p>
+## Selected private work
 
----
+My project repositories are private because they hold client, academic or unreleased work. These summaries describe the engineering only. Client names, deployments and data stay confidential.
 
-## 🛠 Tech Stack
+| Area | What I built |
+|:--|:--|
+| **Emergency response** | A mobile app for callers and responders, with live control-room dashboards. Alerts go to the nearest available unit, and callers without internet get a ready-to-send SMS with their location.<br>`React Native` `React` `PostGIS` |
+| **AI-assisted inspection** | Reads printed information from a photo, checks it against written rules and produces a report. Field staff can keep working offline and sync later.<br>`FastAPI` `OCR` `Local language model` |
+| **Records and operations** | A records platform for many organisations, with separate access for each role, bulk import from Excel and an Android app.<br>`React` `PostgreSQL` `Capacitor` |
+| **Learning and certification** | A training portal where people enrol, study, sit assessments and earn certificates, with tools for trainers and administrators.<br>`Next.js` `Supabase` `Cloudflare Workers` |
+| **Tamper-evident capture** | An offline Android camera that keeps every original untouched and records its hash, time and location, so later changes can be detected.<br>`Kotlin` `Jetpack Compose` `CameraX` |
+| **On-device photo organiser** | A desktop app that sorts photos by content, text and person without sending anything off the computer.<br>`Python` `ONNX Runtime` `OpenCV` |
 
-### Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-</p>
+## Research and academic work
 
-### AI / ML / Computer Vision
-<p>
-  <img src="https://img.shields.io/badge/YOLOv8-111111?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-</p>
+- **Document translation that keeps the layout.** Finds the text, tables and figures on a page, translates the text offline and places it back in the same position. The layout model scores 0.979 mAP50 on its validation set.
+- **Explainable aerial detection.** Applies Grad-CAM, LIME and SHAP to YOLOv8, so a reviewer can see what led the model to flag an object.
+- **Browser-based vision console.** Runs object detection, face recognition and image forensics on the user's own machine, using ONNX Runtime Web and WebGPU.
+- **Acoustic fault detection.** Classifies pump recordings as normal or faulty, built for small edge devices. It scores 86.7% on the test set. A two-person course project.
 
-### Web / Backend / Databases
-<p>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
+Current research interest: UAV-based threat detection that combines RGB and thermal imagery.
 
-### Tools
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-</p>
+## Tools
+
+- **AI and vision:** PyTorch, YOLO, OpenCV, ONNX Runtime, MediaPipe, scikit-learn
+- **Backend and data:** Python, FastAPI, Django, PostgreSQL, Supabase
+- **Web and mobile:** TypeScript, React, Next.js, Tailwind CSS, React Native, Capacitor, Kotlin
+- **Delivery:** Docker, Cloudflare, GitHub Actions, GitLab CI
 
 ---
 
-## Featured Projects
-
-### UAV-based IED Detection using YOLO and RGB-Thermal Fusion
-Research-driven detection of IED-like threats from aerial imagery using deep learning and multimodal sensing.
-
-### Border Intrusion and Drone Threat Detection
-Detection of humans, drones, and suspicious movement in surveillance environments using object detection pipelines.
-
-### AI-powered Web Applications
-Practical backend systems built with Django, REST APIs, databases, and analytics-oriented workflows.
-
-> Project repository links will be added here as the repositories are finalized and documented.
-
----
-
-## GitHub Overview
-
-<p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=YashJPrajapati&show_icons=true&theme=default&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashJPrajapati&layout=compact&langs_count=8&theme=default" alt="Top languages" />
-</p>
-
----
-
-<details>
-  <summary><b>More about what I'm working on</b></summary>
-  <br>
-
-- Building placement-ready GitHub repositories with better documentation
-- Strengthening project presentation for internships and placements
-- Expanding practical work in surveillance AI and computer vision systems
-- Growing as a researcher-engineer through implementation-focused projects
-
-</details>
-
----
-
-<p align="center">
-  <i>Focused on building practical AI systems through research, experimentation, and real-world projects.</i>
-</p>
+For project enquiries, or to talk about any of this work, write to [contact@strivesl.in](mailto:contact@strivesl.in).
