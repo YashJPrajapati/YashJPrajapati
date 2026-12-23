@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -4 375 258" width="375" height="258" role="img" aria-label="264 contributions in 2026, by month">
+<!-- shortcut: numbers read from GitHub on 23 December 2026, redraw when they go stale -->
+<style>text{font:13px -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:#9198a1} .k{fill:#f0f6fc} .s{font-weight:600} .v{paint-order:stroke;stroke:#0d1117;stroke-width:5px}</style>
+<rect x=".5" y=".5" width="374" height="249" rx="6" fill="#0d1117" stroke="#3d444d"/>
+<text class="k s" x="20" y="33" style="font-size:15px">Contributions in 2026</text>
+<text class="k s" x="19" y="80" style="font-size:44px">264</text>
+<text x="102" y="80">to 23 December</text>
+<path stroke="#262c36" d="M20 173.4H355"/><text x="20" y="169.4" style="font-size:11px">50</text>
+<path stroke="#262c36" d="M20 130.8H355"/><text x="20" y="126.8" style="font-size:11px">100</text>
+<path fill="#338ced" d="M25.0 216v-0.3q0-4.0 4.0-4.0h10.0q4.0 0 4.0 4.0v0.3z"/>
+<text x="34.0" y="233" text-anchor="middle" style="font-size:11px">Jan</text>
+<text x="61.9" y="233" text-anchor="middle" style="font-size:11px">Feb</text>
+<text x="89.8" y="233" text-anchor="middle" style="font-size:11px">Mar</text>
+<text x="117.7" y="233" text-anchor="middle" style="font-size:11px">Apr</text>
+<path fill="#338ced" d="M136.6 216v-0.0q0-1.7 1.7-1.7h14.6q1.7 0 1.7 1.7v0.0z"/>
+<text x="145.6" y="233" text-anchor="middle" style="font-size:11px">May</text>
+<path fill="#338ced" d="M164.5 216v-28.4q0-4.0 4.0-4.0h10.0q4.0 0 4.0 4.0v28.4z"/>
+<text class="k s v" x="173.5" y="177.6" text-anchor="middle">38</text>
+<text x="173.5" y="233" text-anchor="middle" style="font-size:11px">Jun</text>
+<path fill="#338ced" d="M192.5 216v-21.6q0-4.0 4.0-4.0h10.0q4.0 0 4.0 4.0v21.6z"/>
+<text x="201.5" y="233" text-anchor="middle" style="font-size:11px">Jul</text>
+<text x="229.4" y="233" text-anchor="middle" style="font-size:11px">Aug</text>
+<path fill="#338ced" d="M248.3 216v-1.1q0-4.0 4.0-4.0h10.0q4.0 0 4.0 4.0v1.1z"/>
+<text x="257.3" y="233" text-anchor="middle" style="font-size:11px">Sep</text>
+<path fill="#338ced" d="M276.2 216v-23.3q0-4.0 4.0-4.0h10.0q4.0 0 4.0 4.0v23.3z"/>
+<text x="285.2" y="233" text-anchor="middle" style="font-size:11px">Oct</text>
+<path fill="#338ced" d="M304.1 216v-20.7q0-4.0 4.0-4.0h10.0q4.0 0 4.0 4.0v20.7z"/>
+<text x="313.1" y="233" text-anchor="middle" style="font-size:11px">Nov</text>
+<path fill="#338ced" d="M332.0 216v-100.0q0-4.0 4.0-4.0h10.0q4.0 0 4.0 4.0v100.0z"/>
+<text class="k s v" x="341.0" y="106.0" text-anchor="middle">122</text>
+<text x="341.0" y="233" text-anchor="middle" style="font-size:11px">Dec</text>
+<path stroke="#474d57" d="M20 216.5H355"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -4 375 258" width="375" height="258" role="img" aria-label="13 private code repositories, by main language">
+<!-- shortcut: numbers read from GitHub on 23 December 2026, redraw when they go stale -->
+<style>text{font:13px -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:#9198a1} .k{fill:#f0f6fc} .s{font-weight:600} .v{paint-order:stroke;stroke:#0d1117;stroke-width:5px}</style>
+<rect x=".5" y=".5" width="374" height="249" rx="6" fill="#0d1117" stroke="#3d444d"/>
+<text class="k s" x="20" y="33" style="font-size:15px">Private code repositories</text>
+<text class="k s" x="19" y="80" style="font-size:44px">13</text>
+<text x="70" y="80">by main language</text>
+<text class="k" x="20" y="129" style="font-size:14px">Python</text><rect x="112" y="112" width="24" height="24" rx="4" fill="#338ced"/><rect x="140" y="112" width="24" height="24" rx="4" fill="#338ced"/><rect x="168" y="112" width="24" height="24" rx="4" fill="#338ced"/><rect x="196" y="112" width="24" height="24" rx="4" fill="#338ced"/><rect x="224" y="112" width="24" height="24" rx="4" fill="#338ced"/><rect x="252" y="112" width="24" height="24" rx="4" fill="#338ced"/><text class="k s" x="288" y="129" style="font-size:14px">6</text>
+<text class="k" x="20" y="169" style="font-size:14px">TypeScript</text><rect x="112" y="152" width="24" height="24" rx="4" fill="#338ced"/><rect x="140" y="152" width="24" height="24" rx="4" fill="#338ced"/><rect x="168" y="152" width="24" height="24" rx="4" fill="#338ced"/><rect x="196" y="152" width="24" height="24" rx="4" fill="#338ced"/><rect x="224" y="152" width="24" height="24" rx="4" fill="#338ced"/><rect x="252" y="152" width="24" height="24" rx="4" fill="#338ced"/><text class="k s" x="288" y="169" style="font-size:14px">6</text>
+<text class="k" x="20" y="209" style="font-size:14px">CSS</text><rect x="112" y="192" width="24" height="24" rx="4" fill="#338ced"/><text class="k s" x="148" y="209" style="font-size:14px">1</text>
+
+</svg>
