@@ -77,6 +77,19 @@ My project repositories are private because they hold client, academic or unrele
   </tr>
 </table>
 
+## Open source
+
+<table>
+  <tr>
+    <td>
+      <picture><img src="assets/icon-contributions.svg" width="44" height="58" alt=""></picture><br>
+      <b><a href="https://github.com/YashJPrajapati/contribution-months">contribution-months</a></b><br>
+      A card for GitHub profiles that shows contributions by month and redraws itself every day. There is no token to create and no outside server to rely on. It draws the contributions graph below.<br><br>
+      <code>Python</code> <code>GitHub Actions</code>
+    </td>
+  </tr>
+</table>
+
 ## GitHub activity
 
 <p align="center">
