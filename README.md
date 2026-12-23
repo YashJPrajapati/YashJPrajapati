@@ -28,7 +28,7 @@ Two habits run through the work: permissions are enforced in the database as wel
 
 ## Selected private work
 
-My project repositories are private because they hold client, academic or unreleased work. These cards describe the engineering only. Client names, deployments and data stay confidential.
+These project repositories are private because they hold client, academic or unreleased work. These cards describe the engineering only. Client names, deployments and data stay confidential.
 
 <table>
   <tr>
