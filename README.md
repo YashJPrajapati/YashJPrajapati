@@ -82,7 +82,7 @@ My project repositories are private because they hold client, academic or unrele
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-    <img src="assets/activity-light.svg" width="365" alt="264 contributions in 2026, to 23 December. By month: January 5, May 2, June 38, July 30, September 6, October 32, November 29, December 122, and none in the other months.">
+    <img src="assets/activity-light.svg" width="365" alt="Contributions by month for the last 12 months, with the total.">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
