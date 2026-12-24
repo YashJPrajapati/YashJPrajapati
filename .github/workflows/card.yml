@@ -1,13 +1,23 @@
 name: Contribution card
 on:
   schedule:
-    - cron: "17 2 * * *"
+    - cron: "17 2,8,14,20 * * *"
   workflow_dispatch:
 permissions:
   contents: write
+concurrency: contributions
 jobs:
   draw:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - uses: YashJPrajapati/contribution-months@v1
+      - run: python3 .github/update_contributions.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      # Commits as GitHub's own bot, so an update never counts as a contribution.
+      - run: |
+          git add README.md
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Update the list of merged pull requests"
+          git push
