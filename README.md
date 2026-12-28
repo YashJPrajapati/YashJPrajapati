@@ -91,12 +91,13 @@ These project repositories are private because they hold client, academic or unr
 </table>
 
 <!-- contributions:start -->
-**10 pull requests merged** in 3 projects run by other people, and 6 waiting for review. This list updates itself.
+**11 pull requests merged** in 4 projects run by other people, and 5 waiting for review. This list updates itself.
 
 | Project | Merged | Latest |
 | --- | --- | --- |
 | [academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent) | [7](https://github.com/shuxiachai/academic-commercialization-agent/pulls?q=is%3Apr%20is%3Amerged%20author%3AYashJPrajapati) | [Leave the writer's notes out when an older report is read](https://github.com/shuxiachai/academic-commercialization-agent/pull/1295) |
 | [trida-stack](https://github.com/trillion-labs/trida-stack) | [2](https://github.com/trillion-labs/trida-stack/pulls?q=is%3Apr%20is%3Amerged%20author%3AYashJPrajapati) | [Reject a singular image on /v1/systemone](https://github.com/trillion-labs/trida-stack/pull/202) |
+| [multi-tenant-voice-starter](https://github.com/sentdm-examples/multi-tenant-voice-starter) | [1](https://github.com/sentdm-examples/multi-tenant-voice-starter/pulls?q=is%3Apr%20is%3Amerged%20author%3AYashJPrajapati) | [Check both parts of a tenant change before saving either](https://github.com/sentdm-examples/multi-tenant-voice-starter/pull/15) |
 | [bestax](https://github.com/allxsmith/bestax) | [1](https://github.com/allxsmith/bestax/pulls?q=is%3Apr%20is%3Amerged%20author%3AYashJPrajapati) | [Send a range Slider's form and state attributes to both thumbs](https://github.com/allxsmith/bestax/pull/3233) |
 <!-- contributions:end -->
 
